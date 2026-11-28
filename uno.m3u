@@ -19,3 +19,5 @@ https://zapster.trapemn.tv:1936/CD-LATAM/FoxSports2/playlist.m3u8
 http://158.172.155.130:8000/play/a0ao/index.m3u8
 #EXTINF:-1 tvg-id="disney-eventos-espn" tvg-logo="https://deporflix.pe/wp-content/uploads/2024/04/DISNEY-EVENTOS-200x300.jpg" group-title="Deportes",Disney+ Eventos ESPN
 https://fala.futlivehd.com/disney9/tracks-v1a1/mono.m3u8?ip=103.108.230.51&token=a06a1ca3bea28616b0663255bbd492d93db4af57-36-1794557607-1794503607
+#EXTINF:-1 tvg-id="551525" tvg-name="19:00 ARGENTINA Instituto vs River Plate" group-title="⚽ Eventos Fut 28 Noviembre ⚽" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Vjqq1PCLIs8yifg0gXZynhi6s8-DSBgz7g&s",19:00 ARGENTINA Instituto vs River Plate
+http://tutele.lat:8080/live/Robert1/Robert1/551525.ts
